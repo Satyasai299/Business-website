@@ -1,4 +1,4 @@
-# Deeksha Sri Premium Women's Hostel website
+# Premium Hostel website
 Needs Node.js 20 or newer.
 
     npm install
