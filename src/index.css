@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@theme{--color-plum:#0e3440;--color-lav:#dce8e7;--color-ivory:#f5f7f5;--color-blush:#dce8e7;--color-rose:#95572f;--color-copper:#c98a5e;--color-ink:#1f2628;--font-sans:Inter,system-ui,sans-serif;--font-head:'Playfair Display',Georgia,serif}
+@layer base{body{@apply bg-ivory text-ink font-sans leading-relaxed pb-16 md:pb-0}h1,h2,h3{@apply font-head text-plum leading-tight}h1{@apply text-4xl md:text-6xl font-bold}h2{@apply text-3xl md:text-4xl font-bold mb-4}h3{@apply text-xl font-semibold}:focus-visible{outline:3px solid var(--color-rose);outline-offset:3px}}
+@layer components{.wrap{@apply mx-auto max-w-6xl px-5}.sec{@apply mx-auto max-w-6xl px-5 py-14 md:py-24}.btn{@apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 font-semibold transition}.primary{@apply bg-copper text-ink hover:bg-[#e3ad85]}.ghost{@apply border border-plum text-plum bg-white hover:bg-lav}.field{@apply mt-1 w-full min-h-12 rounded-xl border border-plum/30 bg-white px-4 py-2}}
+.rise{animation:rise .7s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(12px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
